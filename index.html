@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biblioteca de Criativos</title>
+  <meta name="description" content="Biblioteca de criativos de referência e professor para criar criativos virais com essência própria." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- NAV -->
+  <header class="nav">
+    <a href="#topo" class="logo"><span class="logo-mark">◢◤</span> BIBLIOTECA<span class="neon">.CRIATIVOS</span></a>
+    <nav class="nav-links">
+      <a href="#biblioteca">Biblioteca</a>
+      <a href="#professor">Professor</a>
+      <a href="#montador">Montador</a>
+      <a href="#adicionar">Adicionar</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="topo">
+    <p class="mono kicker">// sistema de referência + aprendizado</p>
+    <h1>Biblioteca de <span class="neon-text">Criativos</span></h1>
+    <p class="hero-sub">Cada gravação vira aula. Aqui você guarda os criativos que funcionam, entende <strong>por que</strong> funcionam e transforma cada um num criativo novo com a <strong>sua essência</strong>, não numa cópia.</p>
+    <div class="hero-cta">
+      <a href="#biblioteca" class="btn btn-primary">Abrir biblioteca</a>
+      <a href="#professor" class="btn btn-ghost">Modo professor</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="stat-num" id="stat-criativos">0</span><span class="stat-label">criativos</span></div>
+      <div class="stat"><span class="stat-num" id="stat-projetos">0</span><span class="stat-label">projetos</span></div>
+      <div class="stat"><span class="stat-num" id="stat-nichos">0</span><span class="stat-label">nichos mapeados</span></div>
+    </div>
+  </section>
+
+  <!-- BIBLIOTECA -->
+  <section class="section" id="biblioteca">
+    <div class="section-head">
+      <p class="mono kicker">01 // biblioteca</p>
+      <h2>Criativos de referência</h2>
+      <p class="section-sub">Separados por projeto. Clique num criativo para ver a análise completa: nicho, onde mais aplicar, o que reaproveitar e a copy com a sua essência.</p>
+    </div>
+
+    <div class="tabs" id="tabs" role="tablist"></div>
+    <p class="tab-desc mono" id="tab-desc"></p>
+
+    <div class="toolbar">
+      <input type="search" id="busca" class="input" placeholder="Buscar por título, nicho ou tag..." aria-label="Buscar criativos" />
+      <select id="filtro-nicho" class="input" aria-label="Filtrar por nicho"><option value="">Todos os nichos</option></select>
+    </div>
+
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden></div>
+  </section>
+
+  <!-- PROFESSOR -->
+  <section class="section" id="professor">
+    <div class="section-head">
+      <p class="mono kicker">02 // professor</p>
+      <h2>Da referência ao <span class="neon-text">seu</span> criativo</h2>
+      <p class="section-sub">Replicar o formato é fácil. O que viraliza é o formato certo com uma voz que ninguém mais tem. Esse é o método.</p>
+    </div>
+
+    <!-- Essência -->
+    <div class="panel essencia" id="essencia"></div>
+
+    <!-- Método -->
+    <h3 class="sub-title">Método em 6 passos</h3>
+    <ol class="steps">
+      <li class="step">
+        <span class="step-num">01</span>
+        <h4>Assista 3 vezes</h4>
+        <p>1ª como cliente (o que você sentiu?). 2ª com o som desligado (o visual segura sozinho?). 3ª pausando a cada corte (onde muda o ritmo?).</p>
+      </li>
+      <li class="step">
+        <span class="step-num">02</span>
+        <h4>Disseque o gancho</h4>
+        <p>Anote o que aparece e o que é dito nos 3 primeiros segundos. É isso que para o dedo. Classifique: curiosidade, dor, choque, promessa ou identificação.</p>
+      </li>
+      <li class="step">
+        <span class="step-num">03</span>
+        <h4>Mapeie a estrutura</h4>
+        <p>Quebre em blocos: gancho → problema → virada → prova → chamada. A estrutura é o que você leva. As palavras ficam.</p>
+      </li>
+      <li class="step">
+        <span class="step-num">04</span>
+        <h4>Ache o gatilho</h4>
+        <p>Pergunte: por que alguém assiste até o fim? Prova social, antes e depois, segredo revelado, erro comum, bastidor. Normalmente é um só.</p>
+      </li>
+      <li class="step">
+        <span class="step-num">05</span>
+        <h4>Troque o nicho</h4>
+        <p>Leve a mesma estrutura para outros 3 nichos. Se funciona em todos, é um formato forte. Guarde em "outros nichos".</p>
+      </li>
+      <li class="step">
+        <span class="step-num">06</span>
+        <h4>Injete a sua essência</h4>
+        <p>Reescreva com o seu tom, seus bordões, sua opinião e um exemplo real seu. Se outra pessoa pudesse falar igual, ainda não está pronto.</p>
+      </li>
+    </ol>
+
+    <!-- Anatomia -->
+    <h3 class="sub-title">Anatomia de um criativo viral</h3>
+    <div class="timeline">
+      <div class="tl-block tl-hook"><span class="mono">0–3s</span><strong>Gancho</strong><p>Para o dedo. Imagem forte + frase curta na tela.</p></div>
+      <div class="tl-block"><span class="mono">3–8s</span><strong>Retenção</strong><p>Abre um loop: "e o motivo é...". Corte a cada 1–2s.</p></div>
+      <div class="tl-block"><span class="mono">8–20s</span><strong>Entrega</strong><p>O conteúdo de verdade: dica, prova, bastidor, virada.</p></div>
+      <div class="tl-block"><span class="mono">20–25s</span><strong>Prova</strong><p>Resultado, número, depoimento, antes e depois.</p></div>
+      <div class="tl-block tl-cta"><span class="mono">fim</span><strong>Chamada</strong><p>Uma ação só, clara: chama no direct, clica, salva.</p></div>
+    </div>
+
+    <!-- Ganchos -->
+    <h3 class="sub-title">Banco de ganchos <span class="mono small">clique para copiar</span></h3>
+    <div class="chips" id="ganchos"></div>
+
+    <!-- Fórmulas -->
+    <h3 class="sub-title">Fórmulas de copy</h3>
+    <div class="formulas">
+      <div class="panel formula">
+        <h4>PAS</h4>
+        <p class="mono small">Problema → Agitação → Solução</p>
+        <p>"Seu Instagram tem seguidor mas não tem cliente? (P) Enquanto isso o concorrente da esquina enche a agenda. (A) Com anúncio certo, você aparece pra quem está perto e pronto pra comprar. (S)"</p>
+      </div>
+      <div class="panel formula">
+        <h4>Antes · Depois · Ponte</h4>
+        <p class="mono small">Como era → como ficou → o que fez a diferença</p>
+        <p>"Antes: 2 clientes por semana vindo do boca a boca. Depois: agenda cheia em 30 dias. A ponte: campanha local no Instagram mirando o bairro."</p>
+      </div>
+      <div class="panel formula">
+        <h4>AIDA</h4>
+        <p class="mono small">Atenção → Interesse → Desejo → Ação</p>
+        <p>"Pare de impulsionar post. (A) Tem um jeito de mostrar seu negócio só pra quem compra. (I) Imagina o WhatsApp tocando todo dia. (D) Me chama no direct. (A)"</p>
+      </div>
+      <div class="panel formula">
+        <h4>Erro comum</h4>
+        <p class="mono small">O erro → por que acontece → o certo</p>
+        <p>"O maior erro do pequeno negócio no Instagram é postar pra todo mundo. Quem vê não mora perto. O certo é anunciar pro raio de 5 km da sua loja."</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- MONTADOR -->
+  <section class="section" id="montador">
+    <div class="section-head">
+      <p class="mono kicker">03 // montador de roteiro</p>
+      <h2>Monte o roteiro do seu criativo</h2>
+      <p class="section-sub">Escolha uma estrutura, preencha os campos e a página monta o esqueleto do roteiro. Funciona direto no navegador, sem IA paga. Depois é só colocar a sua voz.</p>
+    </div>
+
+    <div class="montador">
+      <form class="panel form" id="form-roteiro" autocomplete="off">
+        <label>Criativo de referência (opcional)
+          <select id="m-ref" class="input"><option value="">Nenhum</option></select>
+        </label>
+        <label>Estrutura
+          <select id="m-estrutura" class="input">
+            <option value="pas">PAS: problema, agitação, solução</option>
+            <option value="adp">Antes, depois e ponte</option>
+            <option value="erro">Erro comum</option>
+            <option value="bastidor">Bastidor / dia a dia</option>
+            <option value="lista">Lista: 3 motivos / 3 dicas</option>
+          </select>
+        </label>
+        <label>Nicho do cliente <input id="m-nicho" class="input" placeholder="ex.: hamburgueria" /></label>
+        <label>Público <input id="m-publico" class="input" placeholder="ex.: famílias do bairro" /></label>
+        <label>Dor principal <input id="m-dor" class="input" placeholder="ex.: pedido demora e chega frio" /></label>
+        <label>Promessa / transformação <input id="m-promessa" class="input" placeholder="ex.: lanche quente em 25 minutos" /></label>
+        <label>Prova <input id="m-prova" class="input" placeholder="ex.: 4,9 estrelas com 300 avaliações" /></label>
+        <label>Chamada para ação <input id="m-cta" class="input" placeholder="ex.: chama no WhatsApp do perfil" /></label>
+        <label>Toque de essência <input id="m-essencia" class="input" placeholder="um bordão, opinião ou história sua" /></label>
+        <button type="submit" class="btn btn-primary">Montar roteiro</button>
+      </form>
+
+      <div class="panel output">
+        <div class="output-head">
+          <span class="mono">roteiro.txt</span>
+          <button class="btn btn-small" id="copiar-roteiro" type="button">Copiar</button>
+        </div>
+        <pre id="roteiro" class="mono">Preencha os campos e clique em "Montar roteiro".</pre>
+      </div>
+    </div>
+
+    <h3 class="sub-title">Checklist antes de gravar <span class="mono small">fica salvo neste navegador</span></h3>
+    <div class="panel checklist" id="checklist"></div>
+  </section>
+
+  <!-- ADICIONAR -->
+  <section class="section" id="adicionar">
+    <div class="section-head">
+      <p class="mono kicker">04 // como a biblioteca cresce</p>
+      <h2>Adicionar um criativo novo</h2>
+    </div>
+    <ol class="how">
+      <li><strong>Grave a tela</strong> do criativo de referência. Qualidade não importa, o conteúdo sim.</li>
+      <li><strong>Mande a gravação para o Claude</strong> e diga de qual projeto ela é.</li>
+      <li>O Claude <strong>analisa</strong> (nicho, outros nichos, o que reaproveitar) e escreve a <strong>copy com a sua essência</strong>.</li>
+      <li>O vídeo entra na pasta <code>videos/</code> e a análise no arquivo <code>data/criativos.js</code>. A página atualiza sozinha.</li>
+    </ol>
+  </section>
+
+  <footer class="footer mono">
+    <span>BIBLIOTECA.CRIATIVOS</span>
+    <span>referência → análise → essência → criativo</span>
+  </footer>
+
+  <!-- MODAL -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal-backdrop" data-close></div>
+    <article class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" data-close aria-label="Fechar">✕</button>
+      <div id="modal-body"></div>
+    </article>
+  </div>
+
+  <div class="toast" id="toast" hidden>Copiado!</div>
+
+  <script src="data/criativos.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
